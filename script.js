@@ -1,6 +1,6 @@
 // Typing Effect Script
 const textElement = document.getElementById('animated-text');
-const phrases = ["UI Designer", "Web Developer", "Front-End Developer"];
+const phrases = ["UI/UX DESIGNER", "FRONTEND DEVELOPER", "WEB DEVELOPER", "QA ENGINEER"];
 let phraseIndex = 0;
 let charIndex = 0;
 let isTyping = true;
@@ -10,13 +10,29 @@ function type() {
         if (charIndex < phrases[phraseIndex].length) {
             textElement.textContent += phrases[phraseIndex].charAt(charIndex);
             charIndex++;
-            setTimeout(type, 100);
+            setTimeout(type, 100); 
         } else {
             isTyping = false;
-            setTimeout(erase, 1500);
+            setTimeout(erase, 1000); 
         }
     }
 }
+
+function erase() {
+    if (!isTyping) {
+        if (charIndex > 0) {
+            textElement.textContent = phrases[phraseIndex].substring(0, charIndex - 1);
+            charIndex--;
+            setTimeout(erase, 50); 
+        } else {
+            isTyping = true;
+            phraseIndex = (phraseIndex + 1) % phrases.length;
+            setTimeout(type, 500); 
+        }
+    }
+}
+
+setTimeout(type, 1000);
 
 function erase() {
     if (!isTyping) {

@@ -3,126 +3,260 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>Dumindi Navodya</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
+    <div class="floating-lines">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
     <!-- Navigation Bar -->
     <header class="navbar">
-        <span class="nav-name">Dumindi Navodya</span>
-        <nav>
+        <span class="nav-name">Dumindi</span>
+        <nav class="nav-content">
             <ul class="nav-links">
-                <li class="nav-item"><a href="#home">Home</a></li>
-                <li class="nav-item"><a href="#skills">Skills</a></li>
+                <li class="nav-item"><a href="#about">About</a></li>
                 <li class="nav-item"><a href="#projects">Projects</a></li>
-                <li class="nav-item"><a href="#contact">Contact</a></li>
+                <li class="nav-item"><a href="#skills">Skills</a></li>
+                <li class="nav-item"><a href="#contact">Contacts</a></li>
             </ul>
+        
+            <div class="nav-socials">
+                <a href="https://github.com/dumindi315" target="_blank" class="nav-social-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.25.82-.557 0-.272-.01-1.006-.015-1.983-3.328.723-4.033-1.61-4.033-1.61-.54-1.372-1.322-1.743-1.322-1.743-1.085-.745.082-.73.082-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.809 1.306 3.492 1.002.108-.779.419-1.306.762-1.605-2.665-.304-5.466-1.334-5.466-5.931 0-1.31.468-2.381 1.236-3.221-.124-.304-.536-1.521.117-3.178 0 0 1.007-.305 3.3-.999 1.004-.268 2.072-.402 3.14-.402s2.136.134 3.14.402c2.291.694 3.3 1 3.3 1 .653 1.657.241 2.874.118 3.178.769.84 1.235 1.911 1.235 3.221 0 4.59-2.802 5.624-5.475 5.92-.429.37-.811 1.085-.811 2.189 0 1.583.014 2.864.014 3.257 0 .309.219.67.825.556 4.773-1.589 8.202-6.086 8.202-11.385C24 5.373 18.627 0 12 0z"/></svg>
+                </a>
+               <a href="https://www.linkedin.com/in/dumindi-navodya/" target="_blank" class="nav-social-link">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+    </svg>
+</a>
+            </div>
         </nav>
     </header>
 
     <!-- Home Section -->
-    <section id="home">
-        <div class="home-card">
-            <div class="home-content">
-                
-                <div class="profile-photo">
-                    <img src="img.jpg" alt="Your Photo">
-                </div>
-                
-                <div class="text-content">
-                    <h2 class="heading-name">Hello, I'm <span class="name-highlight">Dumindi Navodya</span></h2>
-                    <h3 class="subheading">I'm a <span id="animated-text"></span><span id="cursor">|</span></h3>
-                    <p class="bio-text">
-                        I am a passionate UI designer and front-end developer with a keen eye for modern and user-friendly interfaces. I specialize in creating responsive, accessible, and aesthetically pleasing web experiences. I love to bring designs to life with clean, efficient code.
-                    </p>
-                    <div class="social-links">
-                        <a href="https://github.com/dumindi315" target="_blank" class="social-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.25.82-.557 0-.272-.01-1.006-.015-1.983-3.328.723-4.033-1.61-4.033-1.61-.54-1.372-1.322-1.743-1.322-1.743-1.085-.745.082-.73.082-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.809 1.306 3.492 1.002.108-.779.419-1.306.762-1.605-2.665-.304-5.466-1.334-5.466-5.931 0-1.31.468-2.381 1.236-3.221-.124-.304-.536-1.521.117-3.178 0 0 1.007-.305 3.3-.999 1.004-.268 2.072-.402 3.14-.402s2.136.134 3.14.402c2.291.694 3.3 1 3.3 1 .653 1.657.241 2.874.118 3.178.769.84 1.235 1.911 1.235 3.221 0 4.59-2.802 5.624-5.475 5.92-.429.37-.811 1.085-.811 2.189 0 1.583.014 2.864.014 3.257 0 .309.219.67.825.556 4.773-1.589 8.202-6.086 8.202-11.385C24 5.373 18.627 0 12 0z"/></svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/dumindi-navodya/" target="_blank" class="social-link">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-2 16h-2v-6h2v6zm-1-6.891c-.607 0-1.1-.496-1.1-1.1 0-.604.493-1.095 1.1-1.095s1.1.491 1.1 1.095c0 .604-.493 1.1-1.1 1.1zm8 6.891h-1.998v-3.704c0-2.223-2.025-2.064-2.28-1.043.204-.374.372-.821.5-1.309.117-.442.179-.894.179-1.259 0-1.127-.962-2.043-2.146-2.043-1.183 0-2.146.916-2.146 2.043 0 .365.062.817.179 1.259.128.488.296.935.5 1.309-.255-1.021-2.28-1.18-2.28 1.043v3.704h-2v-6h2v.834c.307-.487.822-.834 1.401-1.018.579-.184 1.199-.276 1.83-.276 2.158 0 3.769 1.488 3.769 4.745v2.749z"/></svg>
-                        </a>
-                    </div>
+    <section id="home" class="hero-section">
+        <div class="hero-text-side">
+            <span class="hero-role"><span id="animated-text"></span><span id="cursor">|</span></span>
+            <h1 class="hero-title">Hi, I'm<br>Dumindi Navodya</h1>
+            <p class="hero-desc">
+                I am a passionate UI designer and front-end developer with a keen eye for modern and user-friendly interfaces. I specialize in creating responsive and aesthetically pleasing web experiences.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        
+        <div class="hero-image-side">
+            <img src="Images\dumindi.png" alt="Dumindi Navodya" class="hero-img">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-heading">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! I'm <strong>Dumindi Navodya</strong>, a passionate UI/UX Designer and Front-End Developer. I enjoy creating beautiful, user-centric, and highly interactive digital experiences that solve real-world problems.</p>
+                    <p>With a strong foundation in modern web technologies and an eye for design, I bridge the gap between aesthetics and functionality. When I'm not coding or designing, I love exploring new technologies and continuously improving my skills to stay up-to-date with the latest industry trends.</p>
+                    
                 </div>
             </div>
         </div>
     </section>
     
+   <!-- Skills Section -->
     <!-- Skills Section -->
     <section id="skills">
-        <div class="container">
-            <h2 class="section-heading">My Skills</h2>
-            <div class="skills-grid">
-                
-                <div class="skill-card" data-percentage="85">
-                    <div class="skill-circle-container">
-                        <canvas class="skill-circle"></canvas>
-                       
-                        <svg class="skill-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/><path d="M15 5l3 3"/></svg>
-                        <span class="skill-percentage-text">0%</span>
-                    </div>
-                    <h3>UI/UX Design</h3>
-                    <p>Creating intuitive user flows, wireframes, prototypes, and visually appealing designs.</p>
-                </div>
-                
-                <div class="skill-card" data-percentage="90">
-                    <div class="skill-circle-container">
-                        <canvas class="skill-circle"></canvas>
-                        
-                        <svg class="skill-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-                        <span class="skill-percentage-text">0%</span>
-                    </div>
-                    <h3>Front-End Development</h3>
-                    <p>Building responsive and accessible user interfaces using HTML, CSS, and modern JavaScript frameworks.</p>
-                </div>
-                
-                <div class="skill-card" data-percentage="75">
-                    <div class="skill-circle-container">
-                        <canvas class="skill-circle"></canvas>
-                        
-                        <svg class="skill-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.35"/><path d="M16 17l-4 4-4-4"/></svg>
-                        <span class="skill-percentage-text">0%</span>
-                    </div>
-                    <h3>Web Performance</h3>
-                    <p>Optimizing websites for speed, efficiency, and a seamless user experience on all devices.</p>
+        <h2 class="section-heading">My Skills</h2>
+        <div class="hex-network" id="hexNetwork">
+            
+            <!-- Lines අඳින්න ඕන Canvas එක -->
+            <canvas id="networkCanvas"></canvas>
+            
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" class="skill-icon" alt="HTML">
+                    <span>HTML</span>
                 </div>
             </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" class="skill-icon" alt="CSS">
+                    <span>CSS</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" class="skill-icon" alt="JS">
+                    <span>JS</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" class="skill-icon" alt="React">
+                    <span>React</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" class="skill-icon" alt="Flutter">
+                    <span>Flutter</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" class="skill-icon" alt="Python">
+                    <span>Python</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" class="skill-icon" alt="PHP">
+                    <span>PHP</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" class="skill-icon" alt="MySQL">
+                    <span>MySQL</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" class="skill-icon" alt="MongoDB">
+                    <span>MongoDB</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" class="skill-icon" alt="Docker">
+                    <span>Docker</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" class="skill-icon" alt="Jira">
+                    <span>Jira</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/trello/trello-plain.svg" class="skill-icon" alt="Trello">
+                    <span>Trello</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" class="skill-icon" alt="Postman">
+                    <span>Postman</span>
+                </div>
+            </div>
+            <div class="hex">
+                <div class="hex-inner">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/selenium/selenium-original.svg" class="skill-icon" alt="Selenium">
+                    <span>Selenium</span>
+                </div>
+            </div>
+            
         </div>
     </section>
 
     <!-- Projects Section -->
     <section id="projects">
-        <div class="container">
-            <h2 class="section-heading">My Projects</h2>
-            <div class="projects-grid">
-                
+        <h2 class="section-heading">My Projects</h2>
         
-                <div class="project-card">
-                    <div class="project-card-content">
-                        <h3>Project One</h3>
-                        <p>An e-commerce platform featuring a clean user interface and smooth product browsing experience.</p>
-                        <a href="https://github.com/dumindi315/Matea" class="project-link">View Project &rarr;</a>
-                    </div>
-                </div>
+        <div class="projects-grid">
+            <!-- Project 1: Auracare -->
+            <div class="project-card">
+                <img src="Images\AuraCare Health App Showcase.png" alt="Auracare App UI" class="project-img">
                 
-                <div class="project-card">   
-                    <div class="project-card-content">
-                        <h3>Project Two</h3>
-                        <p>A complete redesign of a portfolio website, focusing on modern UI/UX principles and responsive design</p>
-                        <a href="#" class="project-link">View Project &rarr;</a>
+                <div class="project-content">
+                    <h3 class="project-title">Auracare App</h3>
+                    <p class="project-desc">
+                        A modern healthcare mobile application designed to streamline patient appointments, health tracking, and medical records. It features a clean, user-friendly UI with a seamless dark neon theme to enhance user experience and accessibility.
+                    </p>
+                    
+                    <div class="project-links">
+        <!-- GitHub Link -->
+    <a href="https://github.com/GayathriIsurika/AuraCare-App" target="_blank" class="project-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.25.82-.557 0-.272-.01-1.006-.015-1.983-3.328.723-4.033-1.61-4.033-1.61-.54-1.372-1.322-1.743-1.322-1.743-1.085-.745.082-.73.082-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.809 1.306 3.492 1.002.108-.779.419-1.306.762-1.605-2.665-.304-5.466-1.334-5.466-5.931 0-1.31.468-2.381 1.236-3.221-.124-.304-.536-1.521.117-3.178 0 0 1.007-.305 3.3-.999 1.004-.268 2.072-.402 3.14-.402s2.136.134 3.14.402c2.291.694 3.3 1 3.3 1 .653 1.657.241 2.874.118 3.178.769.84 1.235 1.911 1.235 3.221 0 4.59-2.802 5.624-5.475 5.92-.429.37-.811 1.085-.811 2.189 0 1.583.014 2.864.014 3.257 0 .309.219.67.825.556 4.773-1.589 8.202-6.086 8.202-11.385C24 5.373 18.627 0 12 0z"/></svg>
+        GitHub
+    </a>
+    <!-- Figma Link -->
+    <a href="https://www.figma.com/design/ae1QAaMofRUWuCQBUgtUmW/AuraCare?node-id=0-1&p=f&t=yNfu3gZZtJs2KSte-0" target="_blank" class="project-btn figma-btn">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 2.004a4 4 0 1 0 0 8v.001h4v-8H8zm8.006 8V6.002a4 4 0 1 0-4-3.998v4h4.002v3.998c0 2.209-1.791 4-4.002 4A4 4 0 1 1 8 10v4.004a4 4 0 1 0 4 3.998v-4h4.006a4.003 4.003 0 0 0 0-8.006zM8 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+        Figma
+    </a>
+</div>
+                </div>
+            </div>
+            <!-- Project 2: ElderShield -->
+            <div class="project-card">
+                <img src="Images\ElderShield Mobile App Showcase.png" alt="ElderShield App UI" class="project-img">
+                
+                <div class="project-content">
+                    <h3 class="project-title">ElderShield App</h3>
+                    <p class="project-desc">
+                        A thoughtful mobile application designed to assist and protect the elderly. It focuses on accessible design, emergency assistance, and daily health tracking with an intuitive, senior-friendly interface.
+                    </p>
+                    
+                    <div class="project-links">
+                        <!-- Figma Link -->
+                        <a href="https://www.figma.com/design/DNNaWDyiH197xLIPdOgBDw/ElderShield?node-id=34-2&p=f&t=n6OIfmSXVBd2WrC2-0" target="_blank" class="project-btn figma-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 2.004a4 4 0 1 0 0 8v.001h4v-8H8zm8.006 8V6.002a4 4 0 1 0-4-3.998v4h4.002v3.998c0 2.209-1.791 4-4.002 4A4 4 0 1 1 8 10v4.004a4 4 0 1 0 4 3.998v-4h4.006a4.003 4.003 0 0 0 0-8.006zM8 10a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+                            Figma
+                        </a>
                     </div>
                 </div>
             </div>
+
+            <!-- Project 3: Matea Tea Shop -->
+            <div class="project-card">
+                <img src="Images\Matea Tea Shop Website Showcase.png" alt="Matea Tea Website" class="project-img">
+                
+                <div class="project-content">
+                    <h3 class="project-title">Matea Tea Shop</h3>
+                    <p class="project-desc">
+                        A clean and refreshing landing page designed for a premium tea brand. It highlights product curation and brand story with a modern layout, focusing on tranquility, tradition, and taste.
+                    </p>
+                    
+                    <div class="project-links">
+                        <!-- GitHub Link-->
+                        <a href="https://github.com/dumindi315/Matea" target="_blank" class="project-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.25.82-.557 0-.272-.01-1.006-.015-1.983-3.328.723-4.033-1.61-4.033-1.61-.54-1.372-1.322-1.743-1.322-1.743-1.085-.745.082-.73.082-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.809 1.306 3.492 1.002.108-.779.419-1.306.762-1.605-2.665-.304-5.466-1.334-5.466-5.931 0-1.31.468-2.381 1.236-3.221-.124-.304-.536-1.521.117-3.178 0 0 1.007-.305 3.3-.999 1.004-.268 2.072-.402 3.14-.402s2.136.134 3.14.402c2.291.694 3.3 1 3.3 1 .653 1.657.241 2.874.118 3.178.769.84 1.235 1.911 1.235 3.221 0 4.59-2.802 5.624-5.475 5.92-.429.37-.811 1.085-.811 2.189 0 1.583.014 2.864.014 3.257 0 .309.219.67.825.556 4.773-1.589 8.202-6.086 8.202-11.385C24 5.373 18.627 0 12 0z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
         </div>
     </section>
 
     <!-- Contact Section -->
     <section id="contact">
-        <div class="container">
-            <h2 class="section-heading">Get in Touch</h2>
+        <h2 class="section-heading">Get in Touch</h2>
+        <div class="contact-container">
             <div class="contact-card">
+                <p class="contact-subtitle">Have a question or want to work together? Leave a message!</p>
                 <form id="contact-form">
                     <div class="form-group">
                         <input type="text" id="name" name="name" placeholder="Your Name" class="form-input" required>
@@ -135,9 +269,10 @@
                     </div>
                     <button type="submit" class="form-button">Send Message</button>
                 </form>
+                
                 <div class="contact-info">
-                    <p>You can also find me at:</p>
-                    <p class="contact-email">dumindinavodya125@gmail.com</p>
+                    <p>Or email me directly at:</p>
+                    <a href="mailto:dumindinavodya125@gmail.com" class="contact-email">dumindinavodya125@gmail.com</a>
                 </div>
             </div>
         </div>
@@ -150,10 +285,12 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.82-.25.82-.557 0-.272-.01-1.006-.015-1.983-3.328.723-4.033-1.61-4.033-1.61-.54-1.372-1.322-1.743-1.322-1.743-1.085-.745.082-.73.082-.73 1.205.084 1.838 1.236 1.838 1.236 1.07 1.834 2.809 1.306 3.492 1.002.108-.779.419-1.306.762-1.605-2.665-.304-5.466-1.334-5.466-5.931 0-1.31.468-2.381 1.236-3.221-.124-.304-.536-1.521.117-3.178 0 0 1.007-.305 3.3-.999 1.004-.268 2.072-.402 3.14-.402s2.136.134 3.14.402c2.291.694 3.3 1 3.3 1 .653 1.657.241 2.874.118 3.178.769.84 1.235 1.911 1.235 3.221 0 4.59-2.802 5.624-5.475 5.92-.429.37-.811 1.085-.811 2.189 0 1.583.014 2.864.014 3.257 0 .309.219.67.825.556 4.773-1.589 8.202-6.086 8.202-11.385C24 5.373 18.627 0 12 0z"/></svg>
             </a>
             <a href="https://www.linkedin.com/in/dumindi-navodya/" target="_blank">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm-2 16h-2v-6h2v6zm-1-6.891c-.607 0-1.1-.496-1.1-1.1 0-.604.493-1.095 1.1-1.095s1.1.491 1.1 1.095c0 .604-.493 1.1-1.1 1.1zm8 6.891h-1.998v-3.704c0-2.223-2.025-2.064-2.28-1.043.204-.374.372-.821.5-1.309.117-.442.179-.894.179-1.259 0-1.127-.962-2.043-2.146-2.043-1.183 0-2.146.916-2.146 2.043 0 .365.062.817.179 1.259.128.488.296.935.5 1.309-.255-1.021-2.28-1.18-2.28 1.043v3.704h-2v-6h2v.834c.307-.487.822-.834 1.401-1.018.579-.184 1.199-.276 1.83-.276 2.158 0 3.769 1.488 3.769 4.745v2.749z"/></svg>
-            </a>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+    </svg>
+</a>
         </div>
-        <p>&copy; 2025 Dumindi Navodya. All rights reserved.</p>
+        <p>&copy; 2026 Dumindi Navodya. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
